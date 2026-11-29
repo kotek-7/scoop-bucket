@@ -1,16 +1,16 @@
 {
-    "version": "0.7.2",
+    "version": "0.7.3",
     "description": "Graph-based workspace for coding agents",
     "homepage": "https://github.com/kotek-7/graphait",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kotek-7/graphait/releases/download/v0.7.2/graphait-0.7.2-x64-setup.exe#/dl.7z",
-            "hash": "0551f76f82f8b0005b2e62005e53708231d89c74e3471c5e5deaa9ccacf207b1"
+            "url": "https://github.com/kotek-7/graphait/releases/download/v0.7.3/graphait-0.7.3-x64-setup.exe#/dl.7z",
+            "hash": "2a205fdbd7b7669a29d766191eb3970ceedf2bf4ac1150384ee94903a14e1485"
         },
         "arm64": {
-            "url": "https://github.com/kotek-7/graphait/releases/download/v0.7.2/graphait-0.7.2-arm64-setup.exe#/dl.7z",
-            "hash": "574a20ddf8b7d15fc566112a1acec2ae6db7ce5fa376ef0ad87dfd367c0b3f2b"
+            "url": "https://github.com/kotek-7/graphait/releases/download/v0.7.3/graphait-0.7.3-arm64-setup.exe#/dl.7z",
+            "hash": "f96938048cc153eb068ecc7274232861282a6cc73162987b21741f03c4b1c702"
         }
     },
     "pre_install": [
